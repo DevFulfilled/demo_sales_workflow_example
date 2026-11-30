@@ -17,19 +17,19 @@ Qlik_Sales_Test_Data.xlsx
 
 --------------------------------------------------------------------------------
 
-Name: vCustomerFile
-ID: a1143ac0-d684-4be7-a62f-45bcbbfc00bc
-Script Created: Yes
-Definition:
-Customers(1).csv
-
---------------------------------------------------------------------------------
-
 Name: vProductFile
 ID: ed83a3c0-909c-4fdd-8661-9c8829a659c9
 Script Created: Yes
 Definition:
 Products(1).csv
+
+--------------------------------------------------------------------------------
+
+Name: vCustomerFile
+ID: a1143ac0-d684-4be7-a62f-45bcbbfc00bc
+Script Created: Yes
+Definition:
+Customers(1).csv
 
 --------------------------------------------------------------------------------
 
