@@ -21,13 +21,23 @@ sum(SalesAmount)
 
 --------------------------------------------------------------------------------
 
+Title: Average Sales Amount
+Label: Average Sales Amount
+ID: Xxhvc
+Tags: 
+
+Expression:
+Avg(SalesAmount)
+
+--------------------------------------------------------------------------------
+
 Title: Gross Margin Percentage
 Label: Gross Margin Percentage
 ID: YQPD
 Tags: 
 
 Expression:
-If([Total Sales] <> 0, ([Total Sales] - [Total Cost]) / [Total Sales])
+If([Total Sales] <> 0, ([Gross Profit]) / [Total Sales])
 
 --------------------------------------------------------------------------------
 

@@ -132,8 +132,8 @@
             ],
             "qLayoutExclude": {
                 "allColumnOrder": {
+                    "1020h0809080u": 1,
                     "1050j09080h0d": 3,
-                    "10f0s0a0d0004": 1,
                     "10h040k030l0u": 2,
                     "10i0p0g0b0c0i": 0
                 },
@@ -170,7 +170,7 @@
                     },
                     "qDef": {
                         "autoSort": true,
-                        "cId": "10f0s0a0d0004",
+                        "cId": "1020h0809080u",
                         "columnWidth": {
                             "percentage": "20",
                             "pixels": "200",
@@ -195,16 +195,13 @@
                         "qAccumulate": 0,
                         "qActiveExpression": 0,
                         "qAggrFunc": "Expr",
-                        "qDef": "Sum(Quantity)",
                         "qExpressions": [],
                         "qGrouping": "N",
-                        "qLabel": "Total Qty",
-                        "qNumFormat": {
-                            "qType": "U",
-                            "qUseThou": 0,
-                            "qnDec": 10
-                        },
                         "qTags": [],
+                        "quarantine": {
+                            "isCustomFormatted": false,
+                            "qNumFormat": []
+                        },
                         "representation": {
                             "imageLabel": "",
                             "imagePosition": "topCenter",
@@ -259,6 +256,7 @@
                             "auto": true
                         }
                     },
+                    "qLibraryId": "agBk",
                     "qMiniChartDef": {
                         "qAttributeExpressions": [],
                         "qMaxNumberPoints": -1,
