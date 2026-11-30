@@ -10,10 +10,10 @@
         "object_type": "masterobject"
     },
     {
-        "expression": "Sum(Quantity)",
-        "is_master_item": false,
-        "label": "Total Qty",
-        "library_id": null,
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "agBk",
         "measure_index": 0,
         "object_id": "3fa9ad4c-c939-441d-9334-e90a4cc8577d",
         "object_title": "",
@@ -60,10 +60,10 @@
         "object_type": "sn-table"
     },
     {
-        "expression": "Sum(Quantity)",
-        "is_master_item": false,
-        "label": "Total Qty",
-        "library_id": null,
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "agBk",
         "measure_index": 0,
         "object_id": "KTFfN",
         "object_title": "",
