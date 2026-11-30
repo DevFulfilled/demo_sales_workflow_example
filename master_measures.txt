@@ -37,7 +37,7 @@ ID: YQPD
 Tags: 
 
 Expression:
-If([Total Sales] <> 0, ([Total Sales] - [Total Cost]) / [Total Sales])
+If([Total Sales] <> 0, ([Gross Profit]) / [Total Sales])
 
 --------------------------------------------------------------------------------
 
