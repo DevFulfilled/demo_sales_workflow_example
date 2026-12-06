@@ -4,6 +4,16 @@
         "field_defs": [],
         "field_labels": [],
         "is_master_item": true,
+        "library_id": "jYmmj",
+        "object_id": "KHJeV",
+        "object_title": "",
+        "object_type": "linechart"
+    },
+    {
+        "dimension_index": 0,
+        "field_defs": [],
+        "field_labels": [],
+        "is_master_item": true,
         "library_id": "98579fda-812e-4433-bf46-5dbf291dfa4e",
         "object_id": "0f43986a-848f-45e1-bd94-8b86a35710b6",
         "object_title": "",
