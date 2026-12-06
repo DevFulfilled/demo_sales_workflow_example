@@ -3,6 +3,16 @@
         "expression": null,
         "is_master_item": true,
         "label": null,
+        "library_id": "LcynfDa",
+        "measure_index": 0,
+        "object_id": "KHJeV",
+        "object_title": "",
+        "object_type": "linechart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
         "library_id": "JYByuzq",
         "measure_index": 0,
         "object_id": "0f43986a-848f-45e1-bd94-8b86a35710b6",
