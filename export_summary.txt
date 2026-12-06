@@ -3,7 +3,35 @@ DEVFULFILLED METADATA EXPORT
 
 Project: 
 Exported By: Richard Pearce
-Exported At: 2026-11-30 13:44:42
+Exported At: 2026-12-06 13:54:58
+
+RELEASE DETAILS
+===============
+
+Title: Sales Timeline Reporting
+Version: 9.0
+Release URL: http://localhost/MyWebsite/account/edit-release-cycle.php?release_id=24&project_id=11
+Description:
+This release improves sales reporting with time-based analysis support.
+
+Changes
+- Added a sales over time chart to help view sales trends across dates.
+- Added a master calendar and updated existing date fields to align with the calendar structure.
+
+LINKED JIRA ISSUES
+==================
+
+Issue: QD-27
+URL: https://devfulfilled.atlassian.net/browse/QD-27
+Title: Create a sales over time chart
+Description:
+Not provided
+
+Issue: QD-28
+URL: https://devfulfilled.atlassian.net/browse/QD-28
+Title: add as master calendar. update any exitsing dates
+Description:
+Not provided
 
 FILES EXPORTED
 ==============
@@ -18,6 +46,7 @@ master_visualisations.txt
 variables.txt
 object_measures.json
 object_dimensions.json
+deep-scan/objects/KHJeV.json
 deep-scan/objects/hkPxa.json
 deep-scan/objects/0f43986a-848f-45e1-bd94-8b86a35710b6.json
 deep-scan/objects/3fa9ad4c-c939-441d-9334-e90a4cc8577d.json
