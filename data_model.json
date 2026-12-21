@@ -43,8 +43,54 @@
             "loose": false,
             "name": "Customer",
             "position": {
-                "x": 579,
+                "x": 1145,
                 "y": 24
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Order Date",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Year",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Quarter",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Month",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Year Month",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Week",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Weekday",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "MasterCalendar",
+            "position": {
+                "x": 24,
+                "y": 101
             },
             "synthetic": false
         },
@@ -79,8 +125,8 @@
             "loose": false,
             "name": "Product",
             "position": {
-                "x": 524,
-                "y": 773
+                "x": 1342,
+                "y": 832
             },
             "synthetic": false
         },
@@ -115,18 +161,13 @@
                     "key_type": "NOT_KEY",
                     "name": "Profit",
                     "synthetic": false
-                },
-                {
-                    "key_type": "NOT_KEY",
-                    "name": "OrderDate",
-                    "synthetic": false
                 }
             ],
             "loose": false,
             "name": "Sales",
             "position": {
-                "x": 1079,
-                "y": 466
+                "x": 607,
+                "y": 575
             },
             "synthetic": false
         }
