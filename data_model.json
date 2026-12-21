@@ -43,7 +43,7 @@
             "loose": false,
             "name": "Customer",
             "position": {
-                "x": 1145,
+                "x": 1022,
                 "y": 24
             },
             "synthetic": false
@@ -125,8 +125,8 @@
             "loose": false,
             "name": "Product",
             "position": {
-                "x": 1342,
-                "y": 832
+                "x": 1023,
+                "y": 746
             },
             "synthetic": false
         },
@@ -166,8 +166,8 @@
             "loose": false,
             "name": "Sales",
             "position": {
-                "x": 607,
-                "y": 575
+                "x": 524,
+                "y": 397
             },
             "synthetic": false
         }
