@@ -1,9 +1,42 @@
 {
-    "associations": [],
+    "associations": [
+        {
+            "fields": [
+                "%CustomerID"
+            ],
+            "tables": [
+                "Customer",
+                "Sales"
+            ]
+        },
+        {
+            "fields": [
+                "%KeyDate"
+            ],
+            "tables": [
+                "MasterCalendar",
+                "Sales"
+            ]
+        },
+        {
+            "fields": [
+                "%ProductID"
+            ],
+            "tables": [
+                "Product",
+                "Sales"
+            ]
+        }
+    ],
     "success": true,
     "tables": [
         {
             "fields": [
+                {
+                    "key_type": "",
+                    "name": "%CustomerID",
+                    "synthetic": false
+                },
                 {
                     "key_type": "NOT_KEY",
                     "name": "CustomerName",
@@ -51,6 +84,11 @@
         {
             "fields": [
                 {
+                    "key_type": "",
+                    "name": "%KeyDate",
+                    "synthetic": false
+                },
+                {
                     "key_type": "NOT_KEY",
                     "name": "Order Date",
                     "synthetic": false
@@ -97,6 +135,11 @@
         {
             "fields": [
                 {
+                    "key_type": "",
+                    "name": "%ProductID",
+                    "synthetic": false
+                },
+                {
                     "key_type": "NOT_KEY",
                     "name": "ProductName",
                     "synthetic": false
@@ -132,6 +175,31 @@
         },
         {
             "fields": [
+                {
+                    "key_type": "",
+                    "name": "%SaleID",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "",
+                    "name": "%OrderID",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "",
+                    "name": "%CustomerID",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "",
+                    "name": "%ProductID",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "",
+                    "name": "%KeyDate",
+                    "synthetic": false
+                },
                 {
                     "key_type": "NOT_KEY",
                     "name": "Channel",
