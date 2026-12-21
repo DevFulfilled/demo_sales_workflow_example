@@ -1,0 +1,134 @@
+{
+    "associations": [],
+    "success": true,
+    "tables": [
+        {
+            "fields": [
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "CustomerName",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Segment",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "City",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Region",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Country",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "CustomerSince",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "CustomerLengthYears",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "Customer",
+            "position": {
+                "x": 579,
+                "y": 24
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "ProductName",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Category",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Subcategory",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "UnitCost",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "UnitPrice",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "Product",
+            "position": {
+                "x": 524,
+                "y": 773
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Channel",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Quantity",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "DiscountPct",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "SalesAmount",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "CostAmount",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Profit",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "OrderDate",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "Sales",
+            "position": {
+                "x": 1079,
+                "y": 466
+            },
+            "synthetic": false
+        }
+    ]
+}
