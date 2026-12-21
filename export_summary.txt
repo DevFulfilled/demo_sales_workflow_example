@@ -3,7 +3,7 @@ DEVFULFILLED METADATA EXPORT
 
 Project: 
 Exported By: Richard Pearce
-Exported At: 2026-12-06 14:02:00
+Exported At: 2026-12-21 17:08:19
 
 RELEASE DETAILS
 ===============
@@ -44,6 +44,7 @@ master_measures.txt
 master_dimensions.txt
 master_visualisations.txt
 variables.txt
+master_item_usage.json
 object_measures.json
 object_dimensions.json
 deep-scan/objects/KHJeV.json
