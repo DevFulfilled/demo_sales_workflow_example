@@ -44,7 +44,7 @@ LOAD
     SalesAmount,
     CostAmount,
     Profit,
-    Date(OrderDate) as OrderDate // Verified Excel date serial. Uses the app's DateFormat.
+    Date(OrderDate) as %KeyDate // Verified Excel date serial. Uses the app's DateFormat.
 FROM [$(vDataPath)/$(vSalesFile)]
 (ooxml, embedded labels, table is Sales);
 
@@ -83,4 +83,33 @@ LOAD
     UnitPrice
 FROM [$(vDataPath)/$(vProductFile)]
 (txt, utf8, embedded labels, delimiter is ',', msq);
+
+
+
+///$tab Master Calendar
+CalendarBounds:
+LOAD
+    Min([%KeyDate]) AS MinDate,
+    Max([%KeyDate]) AS MaxDate
+RESIDENT Sales;
+
+LET vCalendarMin = Floor(Peek('MinDate', 0, 'CalendarBounds'));
+LET vCalendarMax = Floor(Peek('MaxDate', 0, 'CalendarBounds'));
+
+DROP TABLE CalendarBounds;
+
+MasterCalendar:
+LOAD
+    CalendarDay                                   AS [%KeyDate],
+    Date(CalendarDay, 'YYYY-MM-DD')               AS [Order Date],
+    Year(CalendarDay)                             AS [Year],
+    'Q' & Ceil(Month(CalendarDay) / 3)             AS [Quarter],
+    Month(CalendarDay)                            AS [Month],
+    Date(MonthStart(CalendarDay), 'MMM YYYY')     AS [Year Month],
+    Week(CalendarDay)                             AS [Week],
+    WeekDay(CalendarDay)                          AS [Weekday];
+LOAD
+    $(vCalendarMin) + IterNo() - 1 AS CalendarDay
+AUTOGENERATE 1
+WHILE $(vCalendarMin) + IterNo() - 1 <= $(vCalendarMax);
 

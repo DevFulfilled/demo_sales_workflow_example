@@ -17,6 +17,14 @@ Qlik_Sales_Test_Data.xlsx
 
 --------------------------------------------------------------------------------
 
+Name: vCustomerFile
+ID: a1143ac0-d684-4be7-a62f-45bcbbfc00bc
+Script Created: Yes
+Definition:
+Customers(1).csv
+
+--------------------------------------------------------------------------------
+
 Name: vProductFile
 ID: ed83a3c0-909c-4fdd-8661-9c8829a659c9
 Script Created: Yes
@@ -25,11 +33,19 @@ Products(1).csv
 
 --------------------------------------------------------------------------------
 
-Name: vCustomerFile
-ID: a1143ac0-d684-4be7-a62f-45bcbbfc00bc
+Name: vCalendarMin
+ID: 142b8f03-e057-4a55-90d5-5fb62939ec74
 Script Created: Yes
 Definition:
-Customers(1).csv
+45292
+
+--------------------------------------------------------------------------------
+
+Name: vCalendarMax
+ID: bcf9f604-22b9-472d-b327-4f23ecb12637
+Script Created: Yes
+Definition:
+46272
 
 --------------------------------------------------------------------------------
 
