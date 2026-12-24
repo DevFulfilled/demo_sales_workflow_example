@@ -3,35 +3,57 @@ DEVFULFILLED METADATA EXPORT
 
 Project: 
 Exported By: Richard Pearce
-Exported At: 2026-12-21 17:44:12
+Exported At: 2026-12-24 12:54:01
 
 RELEASE DETAILS
 ===============
 
-Title: Sales Timeline Reporting
-Version: 9.0
-Release URL: http://localhost/MyWebsite/account/edit-release-cycle.php?release_id=24&project_id=11
+Title: Master Calendar Load Optimization
+Version: 10.0
+Release URL: http://localhost/MyWebsite/account/edit-release-cycle.php?release_id=25&project_id=11
 Description:
-This release improves sales reporting with time-based analysis support.
+This release improves the sales data calendar load process by reducing unnecessary reload work and adding safer handling for invalid date ranges.
 
 Changes
-- Added a sales over time chart to help view sales trends across dates.
-- Added a master calendar and updated existing date fields to align with the calendar structure.
+- Removes the need for a full resident copy of the Sales table during calendar normalization when OrderDate has already been parsed in the initial Sales load, helping reduce temporary memory usage and reload overhead.
+- Adds validation before generating the master calendar so missing or invalid OrderDate values can be detected and handled with a clear trace message instead of proceeding with an unclear or empty calendar generation step.
 
 LINKED JIRA ISSUES
 ==================
 
-Issue: QD-27
-URL: https://devfulfilled.atlassian.net/browse/QD-27
-Title: Create a sales over time chart
+Issue: QD-31
+URL: https://devfulfilled.atlassian.net/browse/QD-31
+Title: The calendar normalization step creates a full resident copy of the Sales table even though OrderDate was already parsed as a date in the initial Sales load.
 Description:
-Not provided
+This adds reload work and temporarily duplicates the Sales table in memory. For a small CSV this may not matter, but for larger sales data it can slow reloads and increase memory usage. Based on the supplied script, the source date pattern is already date-only, so the extra Floor/rename cycle is unlikely to change the result.
+Evidence: The Sales load creates `Date(Date#(OrderDate, 'YYYY-MM-DD')) as OrderDate`. Later, the Calendar tab creates `Sales_Normalised` with `LOAD *, Date(Floor(OrderDate)) AS OrderDate_Calendar RESIDENT Sales;`, drops the original Sales table, drops OrderDate, renames OrderDate_Calendar, and renames the table back to Sales.
+Suggestion: Normalize OrderDate directly in the original Sales load and remove the resident Sales_Normalised block unless the source actually contains timestamps. If timestamps are present, use a timestamp interpretation pattern that matches the source.
+Example replacement:
+Date(Floor(Date#(OrderDate, 'YYYY-MM-DD'))) as OrderDate,
 
-Issue: QD-28
-URL: https://devfulfilled.atlassian.net/browse/QD-28
-Title: add as master calendar. update any exitsing dates
+Issue: QD-32
+URL: https://devfulfilled.atlassian.net/browse/QD-32
+Title: The master calendar generation does not guard against missing or invalid OrderDate values before using vMinDate and vMaxDate.
 Description:
-Not provided
+If the Sales table is empty or OrderDate fails to parse for all rows, the calendar section may generate no calendar, produce unclear reload behavior, or make troubleshooting harder. This is especially relevant because OrderDate is parsed from CSV text using a specific `YYYY-MM-DD` pattern.
+Evidence: The script calculates `Min(OrderDate)` and `Max(OrderDate)` from Sales, assigns them to `vMinDate` and `vMaxDate`, and then immediately uses them in the `MasterCalendar` `AUTOGENERATE ... WHILE $(vMinDate) + IterNo() - 1 <= $(vMaxDate);` clause.
+Suggestion: Add a validation branch after calculating vMinDate and vMaxDate. Trace a clear message and skip calendar generation when no valid date range exists.
+Example replacement:
+IF Len(Trim('$(vMinDate)')) = 0 OR Len(Trim('$(vMaxDate)')) = 0 THEN
+    TRACE No valid OrderDate values were found; MasterCalendar was skipped.;
+ELSE
+    MasterCalendar:
+    LOAD
+        Date($(vMinDate) + IterNo() - 1) AS OrderDate,
+        Year($(vMinDate) + IterNo() - 1) AS Year,
+        Month($(vMinDate) + IterNo() - 1) AS Month,
+        Date(MonthStart($(vMinDate) + IterNo() - 1), 'MMM YYYY') AS MonthYear,
+        'Q' & Ceil(Month($(vMinDate) + IterNo() - 1) / 3) AS Quarter,
+        Week($(vMinDate) + IterNo() - 1) AS Week,
+        WeekDay($(vMinDate) + IterNo() - 1) AS WeekDay
+    AUTOGENERATE 1
+    WHILE $(vMinDate) + IterNo() - 1 <= $(vMaxDate);
+ENDIF
 
 FILES EXPORTED
 ==============
