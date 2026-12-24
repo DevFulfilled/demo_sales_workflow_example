@@ -90,7 +90,7 @@
                 },
                 {
                     "key_type": "NOT_KEY",
-                    "name": "Order Date",
+                    "name": "OrderDate",
                     "synthetic": false
                 },
                 {
@@ -100,17 +100,17 @@
                 },
                 {
                     "key_type": "NOT_KEY",
-                    "name": "Quarter",
-                    "synthetic": false
-                },
-                {
-                    "key_type": "NOT_KEY",
                     "name": "Month",
                     "synthetic": false
                 },
                 {
                     "key_type": "NOT_KEY",
-                    "name": "Year Month",
+                    "name": "MonthYear",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Quarter",
                     "synthetic": false
                 },
                 {
@@ -120,7 +120,7 @@
                 },
                 {
                     "key_type": "NOT_KEY",
-                    "name": "Weekday",
+                    "name": "WeekDay",
                     "synthetic": false
                 }
             ],
