@@ -33,16 +33,16 @@ Customers(1).csv
 
 --------------------------------------------------------------------------------
 
-Name: vCalendarMin
-ID: 392f960e-f91d-428c-ba62-dbe574f2ac0d
+Name: vMinDate
+ID: d2967cf1-d8aa-4a84-a53e-f29860c01424
 Script Created: Yes
 Definition:
 45292
 
 --------------------------------------------------------------------------------
 
-Name: vCalendarMax
-ID: c9af8d07-4322-44a9-b8a2-824ed45db1a4
+Name: vMaxDate
+ID: 64ef733f-ca0b-482b-ad01-3ba08ef12c69
 Script Created: Yes
 Definition:
 46272
@@ -62,6 +62,22 @@ ID: f3c3a988-b2f1-491d-8d12-2878db7c9d2a
 Script Created: No
 Definition:
 this is a script variable
+
+--------------------------------------------------------------------------------
+
+Name: vCalendarMin
+ID: 392f960e-f91d-428c-ba62-dbe574f2ac0d
+Script Created: No
+Definition:
+45292
+
+--------------------------------------------------------------------------------
+
+Name: vCalendarMax
+ID: c9af8d07-4322-44a9-b8a2-824ed45db1a4
+Script Created: No
+Definition:
+46272
 
 --------------------------------------------------------------------------------
 
