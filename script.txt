@@ -93,8 +93,8 @@ LOAD
     Max([%KeyDate]) AS MaxDate
 RESIDENT Sales;
 
-LET vCalendarMin = Floor(Peek('MinDate', 0, 'CalendarBounds'));
-LET vCalendarMax = Floor(Peek('MaxDate', 0, 'CalendarBounds'));
+LET vMinDate = Floor(Peek('MinDate', 0, 'CalendarBounds'));
+LET vMaxDate = Floor(Peek('MaxDate', 0, 'CalendarBounds'));
 
 DROP TABLE CalendarBounds;
 
@@ -103,6 +103,7 @@ IF Len(Trim('$(vMinDate)')) = 0 OR Len(Trim('$(vMaxDate)')) = 0 THEN
 ELSE
     MasterCalendar:
     LOAD
+		$(vMinDate) + IterNo() - 1 AS %KeyDate,
         Date($(vMinDate) + IterNo() - 1) AS OrderDate, // Verified Excel date serial. Uses the app's DateFormat.
         Year($(vMinDate) + IterNo() - 1) AS Year,
         Month($(vMinDate) + IterNo() - 1) AS Month,
