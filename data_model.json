@@ -11,15 +11,6 @@
         },
         {
             "fields": [
-                "%KeyDate"
-            ],
-            "tables": [
-                "MasterCalendar",
-                "Sales"
-            ]
-        },
-        {
-            "fields": [
                 "%ProductID"
             ],
             "tables": [
@@ -76,59 +67,8 @@
             "loose": false,
             "name": "Customer",
             "position": {
-                "x": 1022,
+                "x": 248,
                 "y": 24
-            },
-            "synthetic": false
-        },
-        {
-            "fields": [
-                {
-                    "key_type": "",
-                    "name": "%KeyDate",
-                    "synthetic": false
-                },
-                {
-                    "key_type": "NOT_KEY",
-                    "name": "Order Date",
-                    "synthetic": false
-                },
-                {
-                    "key_type": "NOT_KEY",
-                    "name": "Year",
-                    "synthetic": false
-                },
-                {
-                    "key_type": "NOT_KEY",
-                    "name": "Quarter",
-                    "synthetic": false
-                },
-                {
-                    "key_type": "NOT_KEY",
-                    "name": "Month",
-                    "synthetic": false
-                },
-                {
-                    "key_type": "NOT_KEY",
-                    "name": "Year Month",
-                    "synthetic": false
-                },
-                {
-                    "key_type": "NOT_KEY",
-                    "name": "Week",
-                    "synthetic": false
-                },
-                {
-                    "key_type": "NOT_KEY",
-                    "name": "Weekday",
-                    "synthetic": false
-                }
-            ],
-            "loose": false,
-            "name": "MasterCalendar",
-            "position": {
-                "x": 24,
-                "y": 101
             },
             "synthetic": false
         },
@@ -168,8 +108,8 @@
             "loose": false,
             "name": "Product",
             "position": {
-                "x": 1023,
-                "y": 746
+                "x": 193,
+                "y": 773
             },
             "synthetic": false
         },
@@ -234,8 +174,8 @@
             "loose": false,
             "name": "Sales",
             "position": {
-                "x": 524,
-                "y": 397
+                "x": 748,
+                "y": 466
             },
             "synthetic": false
         }
