@@ -60,16 +60,6 @@
         "object_type": "masterobject"
     },
     {
-        "expression": "Count([Category])",
-        "is_master_item": false,
-        "label": "Count([Category])",
-        "library_id": null,
-        "measure_index": 0,
-        "object_id": "GzHvS",
-        "object_title": "",
-        "object_type": "sn-table"
-    },
-    {
         "expression": null,
         "is_master_item": true,
         "label": null,
@@ -96,6 +86,16 @@
         "library_id": "YQPD",
         "measure_index": 2,
         "object_id": "KTFfN",
+        "object_title": "",
+        "object_type": "sn-table"
+    },
+    {
+        "expression": "Count([Category])",
+        "is_master_item": false,
+        "label": "Count of Category",
+        "library_id": null,
+        "measure_index": 0,
+        "object_id": "YHgCnR",
         "object_title": "",
         "object_type": "sn-table"
     },
