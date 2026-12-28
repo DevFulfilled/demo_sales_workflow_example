@@ -49,16 +49,6 @@
     },
     {
         "dimension_index": 0,
-        "field_defs": [],
-        "field_labels": [],
-        "is_master_item": true,
-        "library_id": "JEuBWjc",
-        "object_id": "GzHvS",
-        "object_title": "",
-        "object_type": "sn-table"
-    },
-    {
-        "dimension_index": 0,
         "field_defs": [
             "=CustomerName"
         ],
@@ -68,6 +58,16 @@
         "is_master_item": false,
         "library_id": null,
         "object_id": "KTFfN",
+        "object_title": "",
+        "object_type": "sn-table"
+    },
+    {
+        "dimension_index": 0,
+        "field_defs": [],
+        "field_labels": [],
+        "is_master_item": true,
+        "library_id": "JEuBWjc",
+        "object_id": "YHgCnR",
         "object_title": "",
         "object_type": "sn-table"
     }
