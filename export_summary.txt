@@ -3,34 +3,33 @@ DEVFULFILLED METADATA EXPORT
 
 Project: 
 Exported By: Richard Pearce
-Exported At: 2026-12-28 14:33:13
+Exported At: 2026-12-30 11:13:41
 
 RELEASE DETAILS
 ===============
 
-Title: Sales Workflow Measure Label Update
-Version: 11.0
-Release URL: http://localhost/MyWebsite/account/edit-release-cycle.php?release_id=26&project_id=11
+Title: Gross Profit Measure Alignment
+Version: 12.0
+Release URL: http://localhost/MyWebsite/account/edit-release-cycle.php?release_id=27&project_id=11
 Description:
-This release improves the readability of a chart measure in the Sales Workflow.
+This release improves measure maintainability by aligning the Gross Profit calculation with existing reusable master measures.
 
 Changes
-- Renamed a chart-only measure label from the raw expression format to a more business-friendly label, making the chart easier for business users to interpret and clearer when exported, reused, or referenced in screenshots.
+- Updated the Gross Profit measure to use the established Total Sales and Total Cost master measures instead of recalculating sales and cost directly. This centralises the underlying business logic and reduces the risk of future inconsistencies if the base measures are updated.
 
 LINKED JIRA ISSUES
 ==================
 
-Issue: QD-35
-URL: https://devfulfilled.atlassian.net/browse/QD-35
-Title: Sales Workflow - A chart-only measure uses the raw expression as its label.
+Issue: QD-37
+URL: https://devfulfilled.atlassian.net/browse/QD-37
+Title: Gross Profit recalculates sales and cost directly instead of reusing the existing Total Sales and Total Cost master measures.
 Description:
-A chart-only measure uses the raw expression as its label.
-Expression-style labels are harder for business users to interpret and can make future maintenance harder, especially if the table is exported or reused in screenshots. The expression itself is simple, so this does not need to be a master measure unless it becomes reused or business-critical.
-Evidence: Object measure on object_id GzHvS has expression Count([Category]) and label Count([Category]).
-Suggestion: Rename the chart measure to a business-friendly label that explains what is being counted, such as Category Row Count or Category Count, depending on intended meaning.
+Gross Profit recalculates sales and cost directly instead of reusing the existing Total Sales and Total Cost master measures.
+The current expression is logically equivalent today, but it creates a maintenance risk. If Total Sales or Total Cost later receive set analysis, currency logic, exclusions, or other business rules, Gross Profit could become inconsistent unless it is updated separately.
+Evidence: Gross Profit expression: `Sum(SalesAmount) - Sum(CostAmount)`. Related master measures exist: Total Sales `sum(SalesAmount)` and Total Cost `sum(CostAmount)`.
+Suggestion: Define Gross Profit in terms of the reusable base master measures so the business logic remains centralized.
 Example replacement:
-Label: Category Row Count
-Expression: Count([Category])
+[Total Sales] - [Total Cost]
 
 FILES EXPORTED
 ==============
