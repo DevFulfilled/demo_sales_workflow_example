@@ -7,7 +7,7 @@ ID: JYByuzq
 Tags: 
 
 Expression:
-Sum(SalesAmount) - Sum(CostAmount)
+[Total Sales] - [Total Cost]
 
 --------------------------------------------------------------------------------
 
